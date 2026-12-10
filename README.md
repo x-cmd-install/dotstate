@@ -48,12 +48,12 @@ Total: **43,807** lines of code across **104** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 4 | 0 | 0 | 0 |
-| last60d | 2026-10-10 | 0 | 4 | 7 | 1 | 2 | 5 |
-| 90d | 2026-09-10 | 1 | 5 | 7 | 2 | 2 | 11 |
-| last180d | 2026-06-12 | 1 | 5 | 8 | 2 | 3 | 14 |
-| 360d | 2025-12-14 | 44 | 29 | 8 | 30 | 4 | 293 |
-| last720d | 2024-12-19 | 44 | 29 | 8 | 30 | 4 | 301 |
+| 30d | 2026-11-10 | 0 | 0 | 4 | 0 | 0 | 0 |
+| last60d | 2026-10-11 | 0 | 4 | 7 | 1 | 2 | 5 |
+| 90d | 2026-09-11 | 1 | 5 | 7 | 2 | 2 | 11 |
+| last180d | 2026-06-13 | 1 | 5 | 8 | 2 | 3 | 14 |
+| 360d | 2025-12-15 | 44 | 29 | 8 | 30 | 4 | 293 |
+| last720d | 2024-12-20 | 44 | 29 | 8 | 30 | 4 | 301 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for dotstate lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:08:21Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:04:48Z._
