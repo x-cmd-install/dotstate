@@ -38,7 +38,7 @@ Total: **43,807** lines of code across **104** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 400 · **Forks**: 16 · **Open issues**: 35 · **Contributors**: 5
+- **Stars**: 399 · **Forks**: 16 · **Open issues**: 35 · **Contributors**: 5
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **43,807** lines of code across **104** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 0 | 8 | 0 | 1 | 0 |
-| last60d | 2026-10-19 | 0 | 0 | 9 | 0 | 1 | 0 |
-| 90d | 2026-09-19 | 1 | 5 | 10 | 1 | 3 | 11 |
-| last180d | 2026-06-21 | 1 | 5 | 11 | 2 | 3 | 14 |
-| 360d | 2025-12-23 | 44 | 22 | 11 | 30 | 5 | 239 |
-| last720d | 2024-12-28 | 44 | 29 | 11 | 30 | 5 | 301 |
+| 30d | 2026-11-19 | 0 | 0 | 8 | 0 | 1 | 0 |
+| last60d | 2026-10-20 | 0 | 0 | 8 | 0 | 1 | 0 |
+| 90d | 2026-09-20 | 1 | 5 | 10 | 1 | 3 | 11 |
+| last180d | 2026-06-22 | 1 | 5 | 11 | 2 | 3 | 14 |
+| 360d | 2025-12-24 | 40 | 22 | 11 | 30 | 5 | 239 |
+| last720d | 2024-12-29 | 44 | 29 | 11 | 30 | 5 | 301 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for dotstate lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:40:44Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:30:34Z._
