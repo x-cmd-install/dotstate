@@ -14,15 +14,15 @@ x install dotstate
 
 ## Code insight
 
-Total: **43,807** lines of code across **104** files in the top 5 languages.
+Total: **43,978** lines of code across **108** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 36,124 | 3,021 | 5,269 | 96 |
+| Rust | 36,119 | 3,020 | 5,269 | 96 |
 | Json | 5,982 | 0 | 0 | 3 |
 | Css | 1,066 | 29 | 28 | 1 |
-| Sh | 383 | 20 | 40 | 2 |
-| Xml | 144 | 0 | 0 | 2 |
+| Sh | 393 | 21 | 45 | 3 |
+| Nix | 166 | 6 | 23 | 5 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **43,807** lines of code across **104** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.4.1` (2026-09-23)
-- **Last commit**: 2026-10-15
+- **Last commit**: 2026-12-22
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 399 · **Forks**: 16 · **Open issues**: 35 · **Contributors**: 5
+- **Stars**: 399 · **Forks**: 16 · **Open issues**: 35 · **Contributors**: 6
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 29 · **Open PRs**: 11 · **Closed issues**: 30 · **Open issues**: 5 · **Commits**: 301
+- **Releases**: 44 · **Merged PRs**: 31 · **Open PRs**: 10 · **Closed issues**: 31 · **Open issues**: 4 · **Commits**: 303
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 8 | 0 | 1 | 0 |
-| last60d | 2026-10-22 | 0 | 0 | 8 | 0 | 1 | 0 |
-| 90d | 2026-09-22 | 1 | 5 | 10 | 1 | 3 | 5 |
-| last180d | 2026-06-24 | 1 | 5 | 10 | 2 | 3 | 14 |
-| 360d | 2025-12-26 | 39 | 22 | 11 | 30 | 5 | 220 |
-| last720d | 2024-12-31 | 44 | 29 | 11 | 30 | 5 | 301 |
+| 30d | 2026-11-22 | 0 | 2 | 8 | 0 | 1 | 2 |
+| last60d | 2026-10-23 | 0 | 2 | 8 | 0 | 1 | 2 |
+| 90d | 2026-09-23 | 1 | 7 | 10 | 1 | 3 | 7 |
+| last180d | 2026-06-25 | 1 | 7 | 10 | 2 | 3 | 16 |
+| 360d | 2025-12-27 | 39 | 24 | 10 | 31 | 4 | 222 |
+| last720d | 2025-01-01 | 44 | 31 | 10 | 31 | 4 | 303 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for dotstate lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:05:15Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:53:33Z._
